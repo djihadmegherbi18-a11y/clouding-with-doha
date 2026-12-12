@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: Georgia, serif;
+    background:
+        radial-gradient(ellipse at 15% 20%, #ffffff99, transparent 30%),
+        radial-gradient(ellipse at 85% 80%, #ffffffaa, transparent 32%),
+        linear-gradient(145deg, #aebfe5, #d5e8f7, #edf3f8);
+}
+
+/* LITTLE DECORATIONS */
+
+body::before {
+    content: "♡       ✧       ♡       ⋆";
+    position: absolute;
+    top: 9%;
+    left: 8%;
+    color: #8299bd;
+    font-size: 25px;
+    letter-spacing: 15px;
+    opacity: 0.7;
+}
+
+body::after {
+    content: "✧       ♡       ⋆       ♡";
+    position: absolute;
+    bottom: 9%;
+    right: 7%;
+    color: #8299bd;
+    font-size: 25px;
+    letter-spacing: 15px;
+    opacity: 0.7;
+}
+
+/* MAIN PAPER */
+
+.question-card {
+    width: 88%;
+    max-width: 470px;
+    min-height: 370px;
+    padding: 55px 25px;
+    position: relative;
+    text-align: center;
+    background: #fffaf1;
+    border: 3px solid #d7dfeb;
+    border-radius: 28px;
+    box-shadow:
+        0 12px 30px #7186aa35,
+        inset 0 0 0 7px #f5eee3;
+    outline: 1px dashed #b9c9df;
+    outline-offset: -14px;
+}
+
+/* TOP HEARTS */
+
+.tiny-hearts {
+    color: #91a8ce;
+    font-size: 25px;
+    margin-bottom: 38px;
+}
+
+/* QUESTION */
+
+h1 {
+    color: #8197bb;
+    font-size: 39px;
+    margin-bottom: 48px;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    min-height: 55px;
+}
+
+button {
+    border: 1px solid #c8d4e5;
+    border-radius: 30px;
+    padding: 13px 30px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px #8b9bb622;
+    transition: transform 0.3s ease;
+}
+
+#yesBtn {
+    background: #c5d6ed;
+    color: #536d96;
+}
+
+#noBtn {
+    background: #f3e3e8;
+    color: #a47789;
+}
+
+/* LITTLE CHALLENGE */
+
+.dare-text {
+    margin-top: 42px;
+    color: #9aa8bd;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* FINAL MESSAGE */
+
+.question-card p:not(.dare-text) {
+    color: #8299bd;
+    font-size: 19px;
+    margin-top: 25px;
+}
